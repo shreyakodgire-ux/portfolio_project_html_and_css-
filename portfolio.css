@@ -1,0 +1,422 @@
+body{
+    /* margin-left: 40px; */
+    margin:0px;
+    background-color: #F3F3FE;
+}
+/* nav  */
+.nav{
+    position: sticky;
+    top: 0;
+    background-color: #F3F3FECC;
+    display: flex;
+    /* flex-direction: column; */
+    align-items: center;
+    justify-content: space-between;
+    padding-left: 100px;
+    padding-right: 100px;
+    border-bottom: 1px solid #C3C6D74D;
+}
+.name{
+    font-weight: bold;
+    color: #004AC6;
+    font-size: 20px;
+    /* padding-top: -100px; */
+}
+
+a{
+    text-decoration: none;
+    color: black;
+    margin: 8px 8px 8px 8px;
+}
+.button{
+    background-color: #004AC6;
+    border-radius: 15px;
+    color: white;
+    padding: 10px 5px 10px 5px;
+    border: none;
+    outline: none;
+    width: 100px;
+
+}
+/* Home Section */
+.home{
+    display: flex;
+    flex-direction: row;
+    padding-left: 100px;
+    padding-right: 100px;
+    /* gap: 100px; */
+    justify-content: space-between;
+    align-items: center;
+    
+}
+.hello{
+    color: #004AC6;
+    padding-top: 100px;
+
+}
+.home-name{
+    font-weight: bold;
+    font-size: 40px;
+    margin-top: -0px;
+}
+.home-des{
+    color: #434655;
+    margin-top: -10px;
+   
+}
+.home-view-projects{
+    color: white;
+    background-color: #004AC6;
+    outline: none;
+    border: none;
+    border-radius: 15px;
+    width: 140px;
+    height: 60px;
+    margin-right: 30px;
+}
+.home-download-resume{
+    color: #004AC6;
+    background-color: transparent;
+    width: 170px;
+    height: 60px;
+     border-radius: 15px;
+     border-color: #C3C6D7;
+     margin-top: 10px;
+}
+.linkedin{
+    background-color: transparent;
+    margin-top: 10px;
+    position: relative;
+}
+.facebook{
+    position: absolute;
+    margin-top: 39px;
+    margin-left: 10px;
+
+}
+.browser{
+    position: absolute;
+    margin-top: 22px;
+    margin-left: -32px;
+    mix-blend-mode: multiply;
+    
+}
+.insta{
+     position: absolute;
+    margin-top: 23px;
+    margin-left: 2px;
+    mix-blend-mode: multiply;
+}
+.be{
+    width: 100px;
+    /* height: ; */
+    position: absolute;
+    margin-left: 10px;
+    margin-top: 24px;
+    mix-blend-mode: multiply;
+}
+.shreya{
+    width: 500px;
+    margin-top: 30px;
+    height: 500px;
+    object-fit: cover;
+    border-radius: 15px;
+    
+}
+/* =====================About Me================== */
+.about{
+    font-weight: Bold;
+    padding-left: 100px;
+    padding-right: 100px;
+    font-size: 30px;
+
+}
+.about::after {
+    content: "";
+    display: block;
+    width: 43px;
+    height: 3px;
+    background-color: #004AC6;
+    margin-top: 12px;
+    border-radius: 5px;
+}
+.first{
+    color: #434655;
+    padding-left: 100px;
+    padding-right: 100px;
+    font-size: 20px;
+
+}
+.second{
+    color: #434655;
+    padding-left: 100px;
+    padding-right: 100px;
+    font-size: 20px;
+}
+.third{
+    color: #434655;
+    padding-left: 100px;
+    padding-right: 100px;
+    font-size: 20px;
+}
+.bottom{
+    padding-left: 100px;
+    padding-right: 100px;
+    padding-top: 20px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+.bottom-1{
+    background-color: #D8DAFF80;
+    color: #424E60;
+    width: 400px;
+    
+    
+}
+.bottom-11{
+    font-size: 30px;
+}
+.bottom-12{
+    font-size: 20px;
+    color: #697484;
+    margin-top: -20px;
+}
+.bottom-2{
+    background-color: #D8DAFF80;
+    color: #424E60;
+     width: 400px;
+    
+}
+.bottom-21{
+    font-size: 30px;
+}
+.bottom-22{
+    font-size: 20px;
+    color: #697484;
+    margin-top: -20px;
+}
+.bottom-3{
+    background-color: #D8DAFF80;
+    color: #424E60;
+     width: 400px;
+    
+}
+.bottom-31{
+    font-size: 30px;
+}
+.bottom-32{
+    font-size: 20px;
+    color: #697484;
+    margin-top: -20px;
+}
+/* ==============Technical Skills============ */
+technical-skills{
+    /* padding-left: 100px;
+    padding-right: 100px; */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+.skill{
+    padding-left: 100px;
+    padding-right: 100px;
+    font-size: 30px;
+    font-weight: bold;
+    text-align: center;
+}
+.skill-info{
+    color: #434655;
+    font-size: 20px;
+    text-align: center;
+    margin-top: -20px;
+}
+.bottom-skills{
+    display: flex;
+    flex-direction: column;
+    /* gap:10px; */
+    
+    align-items: center;
+}
+
+.html{
+    width: 200px;
+    padding-right: 40px;
+}
+
+/* ===================featured projects============== */
+.featured{
+    padding-left: 100px;
+    padding-right: 100px;
+    font-size: 30px;
+    font-weight: bold;
+}
+.project-des{
+    color: #434655;
+    font-size: 20px;
+    padding-left: 100px;
+    padding-right: 100px;
+    margin-top: -20px;
+}
+.first-projects{
+    width: 300px;
+    height: 400px;
+    border: 1px solid gray;
+    /* padding: 10px 10px 10px 10px; */
+    border-radius: 10px;
+    background-color: #FFFFFF;
+}
+.nyaysetu{
+    width: 300px;
+    height: 200px;
+    border-radius: 10px;
+}
+.projects{
+    padding-left: 100px;
+    padding-right: 100px;
+    display: flex;
+    justify-content: space-around;
+}
+.project1{
+    margin: 10px 10px 10px 10px;
+}
+.project-name{
+    font-weight: bold;
+    font-size: 20px;
+    margin-top: 0px;
+}
+.first-project-des{
+    padding-left: 0px;
+    padding-right: 0px;
+    color: #434655;
+    margin-top: -5px;
+}
+.t1{
+    display: inline-block;
+    background-color: #F1F5F9;
+    color: #505F76;
+    border-radius: 10px;
+     margin-top: 0px;
+}
+.t2{
+    display: inline-block;
+    background-color: #F1F5F9;
+    color: #505F76;
+    border-radius: 10px;
+    margin-top: 0px;
+}
+.t3{
+    display: inline-block;
+    background-color: #F1F5F9;
+    color: #505F76;
+    border-radius: 10px;
+    margin-top: 0px;
+}
+.nyaysetubutton{
+    width: 280px;
+    height: 40px;
+    border-radius: 10px;
+    color: white;
+    background-color: #004AC6;
+    border: none;
+    outline: none;
+}
+/* =====================================contact======================================== */
+.contact-me{
+    display: flex;
+    justify-content: space-between;
+    /* padding-left: 100px; */
+    padding-right: 100px;
+}
+.contact-heading{
+    padding-left: 100px;
+    padding-right: 100px;
+    font-size: 30px;
+    font-weight: bold;
+}
+.contact-heading-des{
+    color: #434655;
+    font-size: 20px;
+    padding-left: 100px;
+    padding-right: 100px;
+    margin-top: -70px;
+}
+.Email{
+    display: flex;
+    padding-left: 100px;
+    padding-right: 100px;
+}
+.email{
+    color:#505F76;
+    margin-left: 15px;
+}
+.e{
+    margin-top: -15px;
+    margin-left: 15px;
+}
+.contact-form{
+    width: 500px;
+    height: 460px;
+    background-color: white;
+    margin-top: 50px;
+    border-radius: 10px;
+    border: 1px solid #C3C6D7;
+    padding: 30px 70px 30px 50px;
+}
+label{
+    color: #434655;
+    font-size: 20px;
+    
+}
+input{
+    width: 500px;
+    padding: 10px 10px 10px 10px;
+    border-radius: 10px;
+    margin-top: 10px;
+    margin-bottom: 20px;
+    background-color: #FAF8FF;
+}
+.text{
+    width: 500px;
+    padding: 10px 10px 10px 10px;
+    border-radius: 10px;
+    margin-top: 10px;
+    margin-bottom: 20px;
+    background-color: #FAF8FF;
+}
+.send{
+    background-color: #004AC6;
+    color: white;
+    width:520px;
+    height: 50px;
+    
+}
+/* ======================footer=========== */
+.footer{
+    border-top: 1px solid #C3C6D74D;
+    height: 100px;
+    background-color: #F3F3FE;
+    padding-left: 100px;
+    padding-right: 100px;
+
+}
+.f1{
+    color: #434655;
+    margin-top: -15px;
+}
+.l{
+    display: flex;    
+    justify-content: flex-end;
+    align-items: center;
+    gap: 15px;
+    
+}
+.links{
+    color: #434655;
+    margin-top: -50px;
+}
